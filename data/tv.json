@@ -1,6 +1,6 @@
 [
   {
-    "id": "tv-0017",
+    "id": "tv-0016",
     "title": "1 Litre of Tears",
     "originalTitle": "1リットルの涙",
     "originalLanguage": "ja",
@@ -15,34 +15,10 @@
       "Drama",
       "Family"
     ],
-    "cover": "covers/tv/tv-0017.jpg",
-    "source": {
-      "provider": "tmdb",
-      "id": "6484"
-    }
-  },
-  {
-    "id": "tv-0016",
-    "title": "Kamen Rider Amazons",
-    "originalTitle": "仮面ライダーアマゾンズ",
-    "originalLanguage": "ja",
-    "altTitles": [
-      "假面骑士亚马逊"
-    ],
-    "creator": "Hidenori Ishida",
-    "creatorOriginal": "石田秀範",
-    "year": 2016,
-    "date": "2026-11-02",
-    "rating": 4,
-    "tags": [
-      "Action",
-      "Adventure",
-      "Sci-Fi"
-    ],
     "cover": "covers/tv/tv-0016.jpg",
     "source": {
       "provider": "tmdb",
-      "id": "100659"
+      "id": "6484"
     }
   },
   {
