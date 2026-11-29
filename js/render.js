@@ -124,12 +124,28 @@ export function placeholderCover(entry) {
   );
 }
 
+/**
+ * Cover URL with a ?v= tag derived from which work the entry is.
+ * Cover files are named after the entry id, and delete.py renumbers ids, so the same
+ * path (covers/tv/tv-0016.jpg) can hold a different work's image afterwards. Browsers
+ * may keep showing the old image from cache; a different work gives a different URL.
+ */
+export function coverUrl(entry) {
+  const key = [entry.title, entry.originalTitle, entry.year, entry.date, entry.source?.provider, entry.source?.id].join('|');
+  let hash = 0x811c9dc5; // FNV-1a, 32 bit
+  for (const ch of key) {
+    hash ^= ch.codePointAt(0);
+    hash = Math.imul(hash, 0x01000193) >>> 0;
+  }
+  return `${entry.cover}?v=${hash.toString(36)}`;
+}
+
 /** <img> if the entry has a cover; falls back to the placeholder if the file fails to load. */
 export function coverArt(entry, { lazy = true, tiltImage = false } = {}) {
   if (!entry.cover) return placeholderCover(entry);
   const img = h('img', {
     class: 'cover__img',
-    src: entry.cover,
+    src: coverUrl(entry),
     alt: '',
     loading: lazy ? 'lazy' : 'eager',
     decoding: 'async',
