@@ -1,5 +1,26 @@
 [
   {
+    "id": "movie-0074",
+    "title": "The Pursuit of Happyness",
+    "originalTitle": "The Pursuit of Happyness",
+    "originalLanguage": "en",
+    "altTitles": [
+      "当幸福来敲门"
+    ],
+    "creator": "Gabriele Muccino",
+    "year": 2006,
+    "date": "2026-11-30",
+    "rating": 4.5,
+    "tags": [
+      "Drama"
+    ],
+    "cover": "covers/movie/movie-0074.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "1402"
+    }
+  },
+  {
     "id": "movie-0073",
     "title": "Blade Runner 2049",
     "originalTitle": "Blade Runner 2049",
