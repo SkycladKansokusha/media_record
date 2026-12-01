@@ -1,5 +1,27 @@
 [
   {
+    "id": "movie-0075",
+    "title": "Taxi Driver",
+    "originalTitle": "Taxi Driver",
+    "originalLanguage": "en",
+    "altTitles": [
+      "出租车司机"
+    ],
+    "creator": "Martin Scorsese",
+    "year": 1976,
+    "date": "2026-12-01",
+    "rating": 4,
+    "tags": [
+      "Crime",
+      "Drama"
+    ],
+    "cover": "covers/movie/movie-0075.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "103"
+    }
+  },
+  {
     "id": "movie-0074",
     "title": "The Pursuit of Happyness",
     "originalTitle": "The Pursuit of Happyness",
