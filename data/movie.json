@@ -1,5 +1,24 @@
 [
   {
+    "id": "movie-0076",
+    "title": "Farewell My Concubine",
+    "originalTitle": "霸王别姬",
+    "originalLanguage": "zh",
+    "creator": "Chen Kaige",
+    "creatorOriginal": "陈凯歌",
+    "year": 1993,
+    "date": "2026-12-03",
+    "rating": 5,
+    "tags": [
+      "Drama"
+    ],
+    "cover": "covers/movie/movie-0076.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "10997"
+    }
+  },
+  {
     "id": "movie-0075",
     "title": "Taxi Driver",
     "originalTitle": "Taxi Driver",
