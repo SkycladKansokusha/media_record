@@ -1,5 +1,40 @@
 [
   {
+    "id": "music-0018",
+    "title": "For Long Tomorrow",
+    "originalLanguage": "ja",
+    "creator": "toe",
+    "year": 2009,
+    "date": "2026-12-05",
+    "rating": 4.5,
+    "tags": [
+      "Rock"
+    ],
+    "cover": "covers/music/music-0018.jpg",
+    "source": {
+      "provider": "itunes",
+      "id": "341744545"
+    }
+  },
+  {
+    "id": "music-0017",
+    "title": "To See the Next Part of the Dream",
+    "originalLanguage": "ko",
+    "creator": "Parannoul",
+    "creatorOriginal": "파란노을",
+    "year": 2021,
+    "date": "2026-12-05",
+    "rating": 4,
+    "tags": [
+      "Rock"
+    ],
+    "cover": "covers/music/music-0017.jpg",
+    "source": {
+      "provider": "itunes",
+      "id": "1563369236"
+    }
+  },
+  {
     "id": "music-0016",
     "title": "Quiet Emotion",
     "originalTitle": "Quiet Emotion",
