@@ -1,5 +1,49 @@
 [
   {
+    "id": "movie-0078",
+    "title": "Blade Runner",
+    "originalTitle": "Blade Runner",
+    "originalLanguage": "en",
+    "altTitles": [
+      "银翼杀手"
+    ],
+    "creator": "Ridley Scott",
+    "year": 1982,
+    "date": "2026-12-05",
+    "rating": 3.5,
+    "tags": [
+      "Sci-Fi",
+      "Drama",
+      "Thriller"
+    ],
+    "cover": "covers/movie/movie-0078.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "78"
+    }
+  },
+  {
+    "id": "movie-0077",
+    "title": "2046",
+    "originalTitle": "2046",
+    "originalLanguage": "zh",
+    "creator": "Wong Kar-wai",
+    "creatorOriginal": "王家卫",
+    "year": 2004,
+    "date": "2026-12-05",
+    "rating": 4.5,
+    "tags": [
+      "Drama",
+      "Sci-Fi",
+      "Romance"
+    ],
+    "cover": "covers/movie/movie-0077.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "844"
+    }
+  },
+  {
     "id": "movie-0076",
     "title": "Farewell My Concubine",
     "originalTitle": "霸王别姬",
