@@ -1,5 +1,26 @@
 [
   {
+    "id": "movie-0079",
+    "title": "You Can See Everything",
+    "originalTitle": "You Can See Everything",
+    "originalLanguage": "en",
+    "altTitles": [
+      "一切如你所见"
+    ],
+    "creator": "Nathan Fielder, Lance Oppenheim",
+    "year": 2026,
+    "date": "2026-12-07",
+    "rating": 5,
+    "tags": [
+      "Documentary"
+    ],
+    "cover": "covers/movie/movie-0079.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "1765072"
+    }
+  },
+  {
     "id": "movie-0078",
     "title": "Blade Runner",
     "originalTitle": "Blade Runner",

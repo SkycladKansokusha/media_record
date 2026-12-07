@@ -1,5 +1,29 @@
 [
   {
+    "id": "anime-0071",
+    "title": "LOOK BACK",
+    "originalTitle": "ルックバック",
+    "originalLanguage": "ja",
+    "altTitles": [
+      "Look Back"
+    ],
+    "creator": "Kiyotaka Oshiyama",
+    "creatorOriginal": "押山清高",
+    "year": 2024,
+    "date": "2026-12-07",
+    "rating": 5,
+    "tags": [
+      "Drama",
+      "Slice of Life",
+      "School"
+    ],
+    "cover": "covers/anime/anime-0071.jpg",
+    "source": {
+      "provider": "anilist",
+      "id": "174788"
+    }
+  },
+  {
     "id": "anime-0070",
     "title": "You and I Are Polar Opposites",
     "originalTitle": "正反対な君と僕",
