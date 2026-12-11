@@ -31,7 +31,7 @@
     "creator": "Ridley Scott",
     "year": 1982,
     "date": "2026-12-05",
-    "rating": 3.5,
+    "rating": 4,
     "tags": [
       "Sci-Fi",
       "Drama",
@@ -684,7 +684,7 @@
     "creator": "Yang Woo-seok",
     "year": 2017,
     "date": "2026-11-13",
-    "rating": 4.0,
+    "rating": 3.5,
     "tags": [
       "Action",
       "Thriller"
@@ -728,7 +728,7 @@
     "creator": "James Cameron",
     "year": 1997,
     "date": "2026-11-11",
-    "rating": 4.0,
+    "rating": 3.0,
     "tags": [
       "Drama",
       "Romance"
@@ -772,7 +772,7 @@
     "creator": "Joseph Sargent",
     "year": 2004,
     "date": "2026-11-11",
-    "rating": 5,
+    "rating": 4,
     "tags": [
       "Drama"
     ],
@@ -1176,7 +1176,7 @@
     "creator": "Christopher Nolan",
     "year": 2020,
     "date": "2026-11-03",
-    "rating": 5,
+    "rating": 4.5,
     "tags": [
       "Action",
       "Thriller",
@@ -1756,8 +1756,7 @@
     "creator": "Marc Webb",
     "year": 2012,
     "date": "2026-11-01",
-    "rating": 5,
-    "review": "First superhero movie.",
+    "rating": 4.5,
     "tags": [
       "Action",
       "Adventure",
