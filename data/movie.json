@@ -1,5 +1,28 @@
 [
   {
+    "id": "movie-0080",
+    "title": "Seven Samurai",
+    "originalTitle": "七人の侍",
+    "originalLanguage": "ja",
+    "altTitles": [
+      "七武士"
+    ],
+    "creator": "Akira Kurosawa",
+    "creatorOriginal": "黒澤明",
+    "year": 1954,
+    "date": "2026-12-15",
+    "rating": 5,
+    "tags": [
+      "Action",
+      "Drama"
+    ],
+    "cover": "covers/movie/movie-0080.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "346"
+    }
+  },
+  {
     "id": "movie-0079",
     "title": "You Can See Everything",
     "originalTitle": "You Can See Everything",
