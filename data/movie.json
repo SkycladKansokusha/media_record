@@ -1,5 +1,26 @@
 [
   {
+    "id": "movie-0081",
+    "title": "Yojimbo",
+    "originalTitle": "用心棒",
+    "originalLanguage": "ja",
+    "creator": "Akira Kurosawa",
+    "creatorOriginal": "黒澤明",
+    "year": 1961,
+    "date": "2026-12-16",
+    "rating": 5,
+    "tags": [
+      "Drama",
+      "Thriller",
+      "Action"
+    ],
+    "cover": "covers/movie/movie-0081.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "11878"
+    }
+  },
+  {
     "id": "movie-0080",
     "title": "Seven Samurai",
     "originalTitle": "七人の侍",
