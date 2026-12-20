@@ -1,5 +1,48 @@
 [
   {
+    "id": "movie-0087",
+    "title": "Three Colors: Blue",
+    "originalTitle": "Trois couleurs : Bleu",
+    "originalLanguage": "fr",
+    "altTitles": [
+      "蓝白红三部曲之蓝"
+    ],
+    "creator": "Krzysztof Kieślowski",
+    "year": 1993,
+    "date": "2026-12-20",
+    "rating": 5,
+    "tags": [
+      "Drama"
+    ],
+    "cover": "covers/movie/movie-0087.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "108"
+    }
+  },
+  {
+    "id": "movie-0086",
+    "title": "Dune: Part Two",
+    "originalTitle": "Dune: Part Two",
+    "originalLanguage": "en",
+    "altTitles": [
+      "沙丘2"
+    ],
+    "creator": "Denis Villeneuve",
+    "year": 2024,
+    "date": "2026-12-20",
+    "rating": 4,
+    "tags": [
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "cover": "covers/movie/movie-0086.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "693134"
+    }
+  },
+  {
     "id": "movie-0085",
     "title": "Dune",
     "originalTitle": "Dune",
