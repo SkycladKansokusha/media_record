@@ -1,5 +1,47 @@
 [
   {
+    "id": "movie-0085",
+    "title": "Dune",
+    "originalTitle": "Dune",
+    "originalLanguage": "en",
+    "altTitles": [
+      "沙丘"
+    ],
+    "creator": "Denis Villeneuve",
+    "year": 2021,
+    "date": "2026-12-20",
+    "rating": 4,
+    "tags": [
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "cover": "covers/movie/movie-0085.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "438631"
+    }
+  },
+  {
+    "id": "movie-0084",
+    "title": "Logan",
+    "originalTitle": "Logan",
+    "originalLanguage": "en",
+    "creator": "James Mangold",
+    "year": 2017,
+    "date": "2026-12-19",
+    "rating": 5,
+    "tags": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "cover": "covers/movie/movie-0084.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "263115"
+    }
+  },
+  {
     "id": "movie-0083",
     "title": "Gone Girl",
     "originalTitle": "Gone Girl",

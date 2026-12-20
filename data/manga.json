@@ -1,5 +1,25 @@
 [
   {
+    "id": "manga-0030",
+    "title": "My Broken Mariko",
+    "originalTitle": "マイ・ブロークン・マリコ",
+    "originalLanguage": "ja",
+    "creator": "Waka Hirako",
+    "creatorOriginal": "平庫ワカ",
+    "year": 2019,
+    "date": "2026-12-20",
+    "rating": 5,
+    "tags": [
+      "Drama",
+      "Josei"
+    ],
+    "cover": "covers/manga/manga-0030.jpg",
+    "source": {
+      "provider": "anilist",
+      "id": "112579"
+    }
+  },
+  {
     "id": "manga-0029",
     "title": "Goodbye, Eri",
     "originalTitle": "さよなら絵梨",
