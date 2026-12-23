@@ -1,5 +1,29 @@
 [
   {
+    "id": "movie-0088",
+    "title": "No Other Choice",
+    "originalTitle": "어쩔수가없다",
+    "originalLanguage": "ko",
+    "altTitles": [
+      "无可奈何"
+    ],
+    "creator": "Park Chan-wook",
+    "creatorOriginal": "박찬욱",
+    "year": 2025,
+    "date": "2026-12-23",
+    "rating": 4,
+    "tags": [
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "cover": "covers/movie/movie-0088.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "639988"
+    }
+  },
+  {
     "id": "movie-0087",
     "title": "Three Colors: Blue",
     "originalTitle": "Trois couleurs : Bleu",
@@ -858,9 +882,10 @@
       "铁雨"
     ],
     "creator": "Yang Woo-seok",
+    "creatorOriginal": "양우석",
     "year": 2017,
     "date": "2026-11-13",
-    "rating": 3.5,
+    "rating": 3,
     "tags": [
       "Action",
       "Thriller"
@@ -1727,6 +1752,7 @@
       "共同警备区"
     ],
     "creator": "Park Chan-wook",
+    "creatorOriginal": "박찬욱",
     "year": 2000,
     "date": "2026-11-02",
     "rating": 5,
@@ -1750,6 +1776,7 @@
       "熔炉"
     ],
     "creator": "Hwang Dong-hyuk",
+    "creatorOriginal": "황동혁",
     "year": 2011,
     "date": "2026-11-02",
     "rating": 5,
@@ -1771,6 +1798,7 @@
       "辩护人"
     ],
     "creator": "Yang Woo-seok",
+    "creatorOriginal": "양우석",
     "year": 2013,
     "date": "2026-11-02",
     "rating": 5,
@@ -1816,6 +1844,7 @@
       "杀人回忆"
     ],
     "creator": "Bong Joon Ho",
+    "creatorOriginal": "봉준호",
     "year": 2003,
     "date": "2026-11-02",
     "rating": 5,
@@ -1839,6 +1868,7 @@
       "凶降喜讯"
     ],
     "creator": "Byun Sung-hyun",
+    "creatorOriginal": "변성현",
     "year": 2025,
     "date": "2026-11-02",
     "rating": 4.5,
@@ -1862,6 +1892,7 @@
       "寄生虫"
     ],
     "creator": "Bong Joon Ho",
+    "creatorOriginal": "봉준호",
     "year": 2019,
     "date": "2026-11-02",
     "rating": 5,
