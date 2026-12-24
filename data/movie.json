@@ -1,5 +1,28 @@
 [
   {
+    "id": "movie-0089",
+    "title": "Kids Return",
+    "originalTitle": "キッズ・リターン",
+    "originalLanguage": "ja",
+    "altTitles": [
+      "坏孩子的天空"
+    ],
+    "creator": "Takeshi Kitano",
+    "creatorOriginal": "北野武",
+    "year": 1996,
+    "date": "2026-12-24",
+    "rating": 5,
+    "tags": [
+      "Drama",
+      "Crime"
+    ],
+    "cover": "covers/movie/movie-0089.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "27233"
+    }
+  },
+  {
     "id": "movie-0088",
     "title": "No Other Choice",
     "originalTitle": "어쩔수가없다",
