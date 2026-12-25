@@ -1,5 +1,29 @@
 [
   {
+    "id": "movie-0091",
+    "title": "Les Misérables",
+    "originalTitle": "Les Misérables",
+    "originalLanguage": "fr",
+    "altTitles": [
+      "悲惨世界"
+    ],
+    "creator": "Fred Cavayé",
+    "year": 2026,
+    "date": "2026-12-25",
+    "rating": 2.5,
+    "review": "I would say this film is not worth spending 3 hours in the cinema. Everything in this film serves a strong commercial purpose. Like the music in the movie is too clamorous, which could take away your attention from the scene, and it does not fit the story. I understand maybe the director wants to depict an epic story scene by the atmosphere created by BGM, but from my perspective, it just doesn’t suit the story.\nAs for the cinematography in this film, it was largely used for storytelling instead of using it as a reflection of the characters’ inner worlds. Which I think it could be done better. The visual language rarely utilised the colour combinations or contrasts to convey feelings from the characters.\nI think this film failed to transform its abundant resources into a unique or personal artistic expression. Yet the story is a complete one, at least I could follow how everything unfolds.",
+    "tags": [
+      "History",
+      "Romance",
+      "Drama"
+    ],
+    "cover": "covers/movie/movie-0091.jpg",
+    "source": {
+      "provider": "tmdb",
+      "id": "1241803"
+    }
+  },
+  {
     "id": "movie-0090",
     "title": "Memento",
     "originalTitle": "Memento",
